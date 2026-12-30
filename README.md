@@ -27,8 +27,8 @@
 
 ## Clone & Build
 ```bash
-git clone --recursive https://github.com/LoggingNewMemory/VaniCho-Kernel-SM-J10F.git
-cd VaniCho-Kernel-SM-J10F
+git clone --recursive https://github.com/LoggingNewMemory/VaniCho-Kernel-SM-J610F.git
+cd VaniCho-Kernel-SM-J610F
 ```
 Using `arm-linux-androideabi-4.9`:
 ```bash
