@@ -27,6 +27,10 @@ obj-$(CONFIG_SECURITY_YAMA)		+= yama/
 obj-$(CONFIG_ARCH_MSM)		        += pfe/
 obj-$(CONFIG_CGROUP_DEVICE)		+= device_cgroup.o
 
+# Knox SDP / DLP
+obj-$(CONFIG_SDP) += sdp/
+obj-$(CONFIG_SDP) += sdp/built-in.o
+
 # Object integrity file lists
 subdir-$(CONFIG_INTEGRITY)		+= integrity
 obj-$(CONFIG_INTEGRITY)			+= integrity/
